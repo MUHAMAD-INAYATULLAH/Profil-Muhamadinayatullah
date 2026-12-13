@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pribadi | Mahasiswa Unpam, Driver Gojek & Touring Enthusiast</title>
+    <!-- Memuat Tailwind CSS untuk styling modern dan responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuat Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-950 text-slate-200 antialiased selection:bg-emerald-500 selection:text-slate-950">
+
+    <!-- Navigasi Utama -->
+    <header class="sticky top-0 z-50 bg-slate-950/85 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
+            <a href="#beranda" class="font-extrabold text-lg tracking-tight text-white flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block shadow-[0_0_10px_rgba(16,185,129,0.7)]"></span>
+                <span>Profil<span class="text-emerald-400">.</span></span>
+            </a>
+
+            <!-- Menu Desktop -->
+            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-400">
+                <a href="#tentang" class="hover:text-white transition-colors">Tentang Saya</a>
+                <a href="#peran" class="hover:text-white transition-colors">Aktivitas</a>
+                <a href="#touring" class="hover:text-white transition-colors">Touring 2027</a>
+                <a href="#proyek" class="hover:text-white transition-colors">Proyek</a>
+                <a href="#kontak" class="px-4 py-2 rounded-full bg-emerald-500 text-slate-950 font-semibold hover:bg-emerald-400 transition-colors">Kontak</a>
+            </nav>
+
+            <!-- Tombol Menu Mobile -->
+            <button id="menu-btn" aria-label="Buka Menu" class="md:hidden p-2 rounded-lg text-slate-300 hover:bg-slate-800 transition-colors">
+                <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+                <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Dropdown Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-5 pb-4 pt-2 space-y-1.5 text-sm font-medium">
+            <a href="#tentang" class="block py-2.5 px-3 rounded-lg hover:bg-slate-800 text-slate-200">Tentang Saya</a>
+            <a href="#peran" class="block py-2.5 px-3 rounded-lg hover:bg-slate-800 text-slate-200">Aktivitas & Peran</a>
+            <a href="#touring" class="block py-2.5 px-3 rounded-lg hover:bg-slate-800 text-amber-400">Rencana Touring 2027</a>
+            <a href="#proyek" class="block py-2.5 px-3 rounded-lg hover:bg-slate-800 text-slate-200">Proyek & Kesibukan</a>
+            <a href="#kontak" class="block py-2.5 px-3 rounded-lg bg-emerald-500 text-slate-950 font-semibold text-center mt-2">Hubungi Saya</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section id="beranda" class="relative overflow-hidden py-20 sm:py-28 px-5 border-b border-slate-800/60">
+            <!-- Aksen cahaya latar lembut -->
+            <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-emerald-500/15 blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-amber-500/10 blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-5xl mx-auto relative z-10">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 border border-slate-700/80 text-xs font-medium text-emerald-300 mb-6">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    Berdomisili di Bogor, Jawa Barat
+                </div>
+
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-tight mb-6">
+                    Mahasiswa <span class="text-emerald-400">Unpam</span>, Driver Gojek &amp; <span class="text-amber-400">Touring Enthusiast</span>.
+                </h1>
+
+                <p class="text-base sm:text-lg text-slate-400 max-w-2xl leading-relaxed mb-9">
+                    Sehari-hari membagi waktu antara kuliah S1 Manajemen di <strong class="text-slate-200 font-semibold">Universitas Pamulang</strong> dari pagi sampai sore, melayani mobilitas sebagai <strong class="text-slate-200 font-semibold">driver Gojek</strong> sekaligus driver pribadi, serta terus ngulik proyek bisnis dan ngoding web langsung dari HP.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-3 sm:gap-4">
+                    <a href="#touring" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold transition-all shadow-lg shadow-emerald-950/50">
+                        Rencana Touring 2027
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </a>
+                    <a href="#tentang" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white font-semibold transition-all">
+                        Kenal Lebih Dekat
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Tentang Saya -->
+        <section id="tentang" class="py-16 sm:py-24 px-5 max-w-5xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-start">
+                <div class="md:col-span-5">
+                    <p class="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-2">Tentang Saya</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
+                        Aktif di kampus, tangguh di jalan, selalu penasaran hal baru.
+                    </h2>
+                </div>
+
+                <div class="md:col-span-7 space-y-4 text-slate-400 text-base leading-relaxed">
+                    <p>
+                        Saya tinggal di <strong class="text-white font-semibold">Bogor</strong> dan saat ini sedang menempuh pendidikan <strong class="text-white font-semibold">S1 Manajemen di Universitas Pamulang (Unpam)</strong> dengan jadwal kuliah reguler dari <strong class="text-white font-semibold">pagi sampai sore</strong>.
+                    </p>
+                    <p>
+                        Di luar jam kuliah, saya aktif di jalan sebagai <strong class="text-emerald-400 font-semibold">driver Gojek (ojek online)</strong> sekaligus membantu mobilitas sebagai <strong class="text-white font-semibold">driver pribadi</strong>. Dari pekerjaan ini, saya belajar langsung soal disiplin waktu, komunikasi, pelayanan pelanggan, dan mental kerja lapangan.
+                    </p>
+                    <p>
+                        Saat waktu senggang, saya suka belajar secara praktik (<em class="text-slate-200">hands-on</em>)—mulai dari merancang konsep brand lokal hingga belajar bikin website sederhana menggunakan smartphone. Dan kalau butuh penyegaran pikiran, jawabannya selalu sama: <strong class="text-amber-400 font-semibold">gas touring naik motor!</strong>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Ringkasan Cepat -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
+                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-5">
+                    <p class="text-xl sm:text-2xl font-extrabold text-white">Unpam</p>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">S1 Manajemen (Pagi–Sore)</p>
+                </div>
+                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-5">
+                    <p class="text-xl sm:text-2xl font-extrabold text-emerald-400">Gojek</p>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">Driver Ojol &amp; Pribadi</p>
+                </div>
+                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-5">
+                    <p class="text-xl sm:text-2xl font-extrabold text-white">Bogor</p>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">Domisili, Jawa Barat</p>
+                </div>
+                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-5">
+                    <p class="text-xl sm:text-2xl font-extrabold text-amber-400">2027</p>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">Target Touring 3 Destinasi</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Aktivitas & Peran Utama -->
+        <section id="peran" class="py-16 sm:py-24 px-5 bg-slate-900/40 border-y border-slate-800/70">
+            <div class="max-w-5xl mx-auto">
+                <div class="max-w-2xl mb-10">
+                    <p class="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-2">Aktivitas &amp; Peran</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+                        Kesibukan yang membentuk cara saya berpikir &amp; bekerja.
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Kartu 1: Kuliah -->
+                    <article class="bg-slate-900 border border-slate-800 hover:border-emerald-500/40 rounded-2xl p-6 transition-colors flex flex-col">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-1">Mahasiswa S1 Manajemen</h3>
+                        <p class="text-xs font-medium text-emerald-400 mb-3">Universitas Pamulang · Pagi–Sore</p>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Menjalani perkuliahan dari pagi sampai sore di Unpam. Fokus mendalami ilmu manajemen, bisnis, dan pemasaran digital agar bisa diterapkan langsung di proyek nyata.
+                        </p>
+                    </article>
+
+                    <!-- Kartu 2: Gojek & Driver Pribadi -->
+                    <article class="bg-slate-900 border border-slate-800 hover:border-emerald-500/40 rounded-2xl p-6 transition-colors flex flex-col">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-1">Driver Gojek &amp; Pribadi</h3>
+                        <p class="text-xs font-medium text-emerald-400 mb-3">Mobilitas &amp; Layanan Harian</p>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Mengutamakan keselamatan, ketepatan waktu, dan kenyamanan penumpang baik saat narik Gojek maupun bertugas sebagai driver pribadi.
+                        </p>
+                    </article>
+
+                    <!-- Kartu 3: Touring & Kreatif -->
+                    <article class="bg-slate-900 border border-slate-800 hover:border-amber-500/40 rounded-2xl p-6 transition-colors flex flex-col">
+                        <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-1">Touring &amp; Eksplorasi Digital</h3>
+                        <p class="text-xs font-medium text-amber-400 mb-3">Hobi &amp; Pengembangan Diri</p>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Hobi touring motor jarak dekat maupun jauh untuk mencari suasana baru, sekaligus mengisi waktu luang dengan belajar web development dan konsep branding.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Rencana Touring 2027 (Timeline Rute) -->
+        <section id="touring" class="py-16 sm:py-24 px-5 max-w-5xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+                <div class="max-w-2xl">
+                    <p class="text-xs font-bold uppercase tracking-widest text-amber-400 mb-2">Hobi &amp; Target Perjalanan</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+                        Rencana Touring Tahun 2027
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-3 leading-relaxed">
+                        Dari touring tipis-tipis di akhir pekan sampai mimpi perjalanan jauh lintas Jawa. Tahun depan (2027), ada tiga destinasi utama yang masuk daftar wajib tempuh.
+                    </p>
+                </div>
+                <span class="inline-flex items-center self-start md:self-auto gap-2 px-4 py-2 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-semibold">
+                    Start dari Bogor · Rute Lintas Jawa
+                </span>
+            </div>
+
+            <!-- Timeline Rute -->
+            <div class="relative border-l-2 border-slate-800 ml-4 sm:ml-6 space-y-8 pl-7 sm:pl-10">
+                <!-- Destinasi 1: Dieng -->
+                <div class="relative bg-slate-900 border border-slate-800 hover:border-amber-500/50 rounded-2xl p-6 transition-all">
+                    <span class="absolute -left-[41px] sm:-left-[53px] top-6 w-6 h-6 rounded-full bg-amber-500 border-4 border-slate-950 flex items-center justify-center shadow-[0_0_12px_rgba(245,158,11,0.5)]"></span>
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Stop 01 · Jawa Tengah</span>
+                        <span class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 font-medium">Negeri di Atas Awan</span>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-2">Dataran Tinggi Dieng</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Membuka perjalanan dengan jalur pegunungan yang sejuk dan menantang. Menikmati kabut pagi, udara dingin khas Wonosobo–Banjarnegara, serta sunrise dari puncak bukit.
+                    </p>
+                </div>
+
+                <!-- Destinasi 2: Jogja -->
+                <div class="relative bg-slate-900 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-6 transition-all">
+                    <span class="absolute -left-[41px] sm:-left-[53px] top-6 w-6 h-6 rounded-full bg-emerald-500 border-4 border-slate-950 flex items-center justify-center shadow-[0_0_12px_rgba(16,185,129,0.5)]"></span>
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Stop 02 · DI Yogyakarta</span>
+                        <span class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 font-medium">Kota Istimewa</span>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-2">Yogyakarta (Jogja)</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Titik istirahat terbaik buat santai sejenak, menikmati suasana malam kota, kulineran, dan mengisi ulang energi sebelum lanjut menuju etape terakhir ke Jawa Timur.
+                    </p>
+                </div>
+
+                <!-- Destinasi 3: Gunung Bromo -->
+                <div class="relative bg-slate-900 border border-slate-800 hover:border-amber-500/50 rounded-2xl p-6 transition-all">
+                    <span class="absolute -left-[41px] sm:-left-[53px] top-6 w-6 h-6 rounded-full bg-amber-500 border-4 border-slate-950 flex items-center justify-center shadow-[0_0_12px_rgba(245,158,11,0.5)]"></span>
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Stop 03 · Jawa Timur</span>
+                        <span class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 font-medium">Destinasi Puncak</span>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-2">Gunung Bromo</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Penutup touring impian 2027: menembus lautan pasir dan dinginnya dini hari demi melihat langsung pemandangan sunrise ikonik di kawasan Taman Nasional Bromo Tengger Semeru.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Proyek & Kesibukan Kreatif -->
+        <section id="proyek" class="py-16 sm:py-24 px-5 bg-slate-900/40 border-t border-slate-800/70">
+            <div class="max-w-5xl mx-auto">
+                <div class="max-w-2xl mb-10">
+                    <p class="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-2">Proyek &amp; Kesibukan</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+                        Proyek bisnis &amp; belajar ngoding di sela waktu.
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Proyek 1: KALATAE -->
+                    <article class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col hover:border-slate-700 transition-colors">
+                        <div class="h-40 bg-gradient-to-br from-slate-800 to-slate-950 p-6 flex flex-col justify-between border-b border-slate-800 relative overflow-hidden">
+                            <div class="absolute -right-6 -bottom-6 w-28 h-28 rounded-full bg-amber-500/15 blur-xl"></div>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-amber-400">Brand Concept</span>
+                            <h3 class="text-2xl font-extrabold text-white tracking-wider">KALATAE</h3>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col">
+                            <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                                Konsep brand tas lokal bergaya kasual dan fungsional, lengkap dengan ide produk seperti <strong class="text-slate-200">Corduroy Urban Sling Bag</strong> dan <strong class="text-slate-200">The Flap-Over Urban</strong> beserta strategi pemasaran digitalnya.
+                            </p>
+                            <div class="mt-auto flex flex-wrap gap-2">
+                                <span class="text-xs font-medium px-3 py-1 rounded-full bg-slate-800 text-slate-300">Branding</span>
+                                <span class="text-xs font-medium px-3 py-1 rounded-full bg-slate-800 text-slate-300">Digital Marketing</span>
+                                <span class="text-xs font-medium px-3 py-1 rounded-full bg-slate-800 text-slate-300">E-Commerce</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyek 2: Web Mobile via Acode -->
+                    <article class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col hover:border-slate-700 transition-colors">
+                        <div class="h-40 bg-gradient-to-br from-emerald-950 to-slate-950 p-6 flex flex-col justify-between border-b border-slate-800 relative overflow-hidden">
+                            <div class="absolute -right-6 -bottom-6 w-28 h-28 rounded-full bg-emerald-500/20 blur-xl"></div>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Mobile Coding</span>
+                            <h3 class="text-2xl font-extrabold text-white tracking-tight">Belajar Web via Acode</h3>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col">
+                            <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                                Mengisi waktu luang dengan belajar otodidak membangun halaman web katalog dan profil pribadi menggunakan <strong class="text-slate-200">HTML, CSS, dan JavaScript</strong> yang ditulis langsung dari HP lewat aplikasi <strong class="text-slate-200">Acode</strong>.
+                            </p>
+                            <div class="mt-auto flex flex-wrap gap-2">
+                                <span class="text-xs font-medium px-3 py-1 rounded-full bg-slate-800 text-emerald-300">HTML &amp; CSS</span>
+                                <span class="text-xs font-medium px-3 py-1 rounded-full bg-slate-800 text-emerald-300">JavaScript</span>
+                                <span class="text-xs font-medium px-3 py-1 rounded-full bg-slate-800 text-emerald-300">Acode</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Kontak / CTA -->
+        <section id="kontak" class="py-16 sm:py-20 px-5 border-t border-slate-800/70">
+            <div class="max-w-3xl mx-auto text-center">
+                <p class="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-3">Mari Terhubung</p>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
+                    Mau ngobrol soal kuliah, bisnis, atau jalur touring?
+                </h2>
+                <p class="text-slate-400 text-base mb-8 max-w-xl mx-auto">
+                    Selalu terbuka untuk bertukar cerita, rekomendasi rute menuju Dieng–Jogja–Bromo, ataupun kolaborasi proyek kecil-kecilan.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+                    <button type="button" onclick="showToast('Nomor WhatsApp siap dihubungkan ke tombol ini!')" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold transition-colors">
+                        WhatsApp
+                    </button>
+                    <button type="button" onclick="showToast('Username Instagram siap dihubungkan ke tombol ini!')" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white font-semibold transition-colors">
+                        Instagram
+                    </button>
+                    <button type="button" onclick="showToast('Alamat Email siap dihubungkan ke tombol ini!')" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold transition-colors">
+                        Email
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800/80 py-6 px-5 text-center text-xs sm:text-sm text-slate-500">
+        <p>&copy; 2026 | Dibuat dari Bogor menuju Dieng, Jogja &amp; Bromo 2027.</p>
+    </footer>
+
+    <!-- Toast Notifikasi (Pengganti alert) -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 px-5 py-3 rounded-xl bg-slate-800 border border-slate-700 text-white text-sm font-medium shadow-2xl opacity-0 pointer-events-none transition-all duration-300 z-50 text-center max-w-[90vw]"></div>
+
+    <script>
+        // Toggle menu mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('icon-open');
+        const iconClose = document.getElementById('icon-close');
+
+        menuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden');
+            iconOpen.classList.toggle('hidden', isHidden);
+            iconClose.classList.toggle('hidden', !isHidden);
+        });
+
+        // Tutup menu mobile otomatis saat tautan diklik
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                iconOpen.classList.remove('hidden');
+                iconClose.classList.add('hidden');
+            });
+        });
+
+        // Fungsi menampilkan notifikasi toast
+        let toastTimer;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.remove('opacity-0', 'pointer-events-none');
+            toast.classList.add('opacity-100');
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('opacity-100');
+                toast.classList.add('opacity-0', 'pointer-events-none');
+            }, 2600);
+        }
+    </script>
+</body>
+</html>
